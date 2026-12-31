@@ -11,19 +11,27 @@
 
   
 
-[![FastAPI](https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+<p  align="center">
 
-[![React](https://img.shields.io/badge/Frontend-React_19-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev/)
+<a  href="https://fastapi.tiangolo.com/"><img  src="https://img.shields.io/badge/Backend-FastAPI-009688?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white"  alt="Backend — FastAPI"  /></a>
 
-[![Go](https://img.shields.io/badge/Agent-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)](https://go.dev/)
+<a  href="https://react.dev/"><img  src="https://img.shields.io/badge/Frontend-React_19-61DAFB?style=for-the-badge&amp;logo=react&amp;logoColor=black"  alt="Frontend — React 19"  /></a>
 
-[![Docker](https://img.shields.io/badge/Deploy-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+<a  href="https://go.dev/"><img  src="https://img.shields.io/badge/Agent-Go-00ADD8?style=for-the-badge&amp;logo=go&amp;logoColor=white"  alt="Agent — Go"  /></a>
 
-[![PostgreSQL](https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+<a  href="https://www.docker.com/"><img  src="https://img.shields.io/badge/Deploy-Docker-2496ED?style=for-the-badge&amp;logo=docker&amp;logoColor=white"  alt="Deploy — Docker"  /></a>
+
+</p>
+
+<p  align="center">
+
+<a  href="https://www.postgresql.org/"><img  src="https://img.shields.io/badge/Database-PostgreSQL-4169E1?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white"  alt="Database — PostgreSQL"  /></a>
+
+</p>
 
   
 
-**Web dashboard + FastAPI control plane + modular Go agent for Windows fleets**
+**Web dashboard + powerful backend + Go agent for Windows**
 
   
 
@@ -69,19 +77,23 @@ A modular Go agent runs on each host and stays connected over WebSocket — you 
 
   
 
-### 📊 Dashboard & management
+<h3>📊 Dashboard &amp; management</h3>
 
-- Live online / offline device status
+<ul>
 
-- Tags, groups, search, and fleet map
+<li>Live online / offline device status</li>
 
-- Real-time updates via WebSocket
+<li>Tags, groups, search, and fleet map</li>
 
-- Active window and host telemetry
+<li>Real-time updates via WebSocket</li>
 
--  **Build Center** — EXE, SCR, DLL, CPL, PS1 from the panel
+<li>Active window and host telemetry</li>
 
-- Dashboard users, quotas, API keys, audit log
+<li><strong>Build Center</strong> — EXE, SCR, DLL, CPL, PS1 from the panel</li>
+
+<li>Dashboard users, quotas, API keys, audit log</li>
+
+</ul>
 
   
 
@@ -91,19 +103,23 @@ A modular Go agent runs on each host and stays connected over WebSocket — you 
 
   
 
-### 🖥️ Remote control
+<h3>🖥️ Remote control</h3>
 
-- Live desktop stream and remote input
+<ul>
 
--  **HVNC** — hidden virtual desktop
+<li>Live desktop stream and remote input</li>
 
-- Interactive PowerShell shell (ConPTY)
+<li><strong>HVNC</strong> — hidden virtual desktop</li>
 
-- File manager — drives, upload, download
+<li>Interactive PowerShell shell (ConPTY)</li>
 
-- Webcam and microphone capture
+<li>File manager — drives, upload, download</li>
 
-- Clipboard monitoring (optional)
+<li>Webcam and microphone capture</li>
+
+<li>Clipboard monitoring (optional)</li>
+
+</ul>
 
   
 
@@ -117,17 +133,21 @@ A modular Go agent runs on each host and stays connected over WebSocket — you 
 
   
 
-### 🔍 Inventory & data
+<h3>🔍 Inventory &amp; data</h3>
 
--  **Discovery** — apps, network, Wi‑Fi, browsers, processes, services, security products, credentials, RDP, SAM/LSA, and more
+<ul>
 
-- Device timeline and command queue
+<li><strong>Discovery</strong> — apps, network, Wi‑Fi, browsers, processes, services, security products, credentials, RDP, SAM/LSA, and more</li>
 
--  **Local Search** — NTFS MFT index in agent RAM
+<li>Device timeline and command queue</li>
 
-- Python automation tasks and assignments
+<li><strong>Local Search</strong> — NTFS MFT index in agent RAM</li>
 
-- Toggleable compile-time agent modules
+<li>Python automation tasks and assignments</li>
+
+<li>Toggleable compile-time agent modules</li>
+
+</ul>
 
   
 
@@ -137,19 +157,23 @@ A modular Go agent runs on each host and stays connected over WebSocket — you 
 
   
 
-### ⚙️ System & security
+<h3>⚙️ System &amp; security</h3>
 
-- JWT authentication, 2FA, scoped dashboard features
+<ul>
 
-- mTLS agent enrollment and certificate pinning
+<li>JWT authentication, 2FA, scoped dashboard features</li>
 
-- Anti-VM / anti-sandbox / anti-tamper build options
+<li>mTLS agent enrollment and certificate pinning</li>
 
--  **Remote Browser** + **SOCKS** via agent `onsite_relay`
+<li>Anti-VM / anti-sandbox / anti-tamper build options</li>
 
-- Enrollment rotate / revoke and build lifecycle
+<li><strong>Remote Browser</strong> + <strong>SOCKS</strong> via agent <code>onsite_relay</code></li>
 
-- In-dashboard documentation at `/docs`
+<li>Enrollment rotate / revoke and build lifecycle</li>
+
+<li>In-dashboard documentation at <code>/docs</code></li>
+
+</ul>
 
   
 
@@ -169,23 +193,33 @@ A modular Go agent runs on each host and stays connected over WebSocket — you 
 
   
 
-| Layer | Technologies |
+<table>
 
-|:--|:--|
+<thead>
 
-| **Frontend** | React 19 · Vite · TypeScript · Tailwind CSS · React Router |
+<tr><th>Layer</th><th>Technologies</th></tr>
 
-| **Backend** | FastAPI · Pydantic · SQLAlchemy · Uvicorn · Playwright |
+</thead>
 
-| **Agent** | Go · Gorilla WebSocket · native capture / HVNC (build tags) |
+<tbody>
 
-| **Database** | PostgreSQL |
+<tr><td><strong>Frontend</strong></td><td>React 19 · Vite · TypeScript · Tailwind CSS · React Router</td></tr>
 
-| **Real-time** | WebSocket (`/api/ws/dashboard` · `/api/ws/device`) |
+<tr><td><strong>Backend</strong></td><td>FastAPI · Pydantic · SQLAlchemy · Uvicorn · Playwright</td></tr>
 
-| **Protocol** | [`protocol/agent_commands.json`](protocol/agent_commands.json) |
+<tr><td><strong>Agent</strong></td><td>Go · Gorilla WebSocket · native capture / HVNC (build tags)</td></tr>
 
-| **Deploy** | Docker Compose |
+<tr><td><strong>Database</strong></td><td>PostgreSQL</td></tr>
+
+<tr><td><strong>Real-time</strong></td><td>WebSocket (<code>/api/ws/dashboard</code> · <code>/api/ws/device</code>)</td></tr>
+
+<tr><td><strong>Protocol</strong></td><td><a  href="protocol/agent_commands.json"><code>protocol/agent_commands.json</code></a></td></tr>
+
+<tr><td><strong>Deploy</strong></td><td>Docker Compose</td></tr>
+
+</tbody>
+
+</table>
 
   
 
@@ -205,37 +239,15 @@ flowchart TB
 
 subgraph CLIENT["CLIENT & ACCESS"]
 
-SPA["Web Dashboard
+SPA["Web Dashboard<br/>React 19 · Vite · TypeScript<br/>Tailwind · xterm · device workspace"]
 
-React 19 · Vite · TypeScript
+NGX["Edge / frontend container<br/>SPA · /api · /ws reverse proxy"]
 
-Tailwind · xterm · device workspace"]
+LAND["Static landing<br/>/landing/"]
 
-  
+TGBOT["Telegram operator bot<br/>optional alerts"]
 
-NGX["Edge / frontend container
-
-SPA · /api · /ws reverse proxy"]
-
-  
-
-LAND["Static landing
-
-/landing/"]
-
-  
-
-TGBOT["Telegram operator bot
-
-optional alerts"]
-
-  
-
-AUTH["Access & authentication
-
-JWT · 2FA · scoped API keys
-
-dashboard user RBAC"]
+AUTH["Access & authentication<br/>JWT · 2FA · scoped API keys<br/>dashboard user RBAC"]
 
 end
 
@@ -243,63 +255,23 @@ end
 
 subgraph CORE["CONTROL PLANE · FastAPI"]
 
-  
+HTTP["HTTP API<br/>devices · discovery · builds<br/>automation · fleet · settings"]
 
-HTTP["HTTP API
+WSD["Dashboard WebSocket<br/>/api/ws/dashboard"]
 
-devices · discovery · builds
+WSA["Agent WebSocket<br/>/api/ws/device"]
 
-automation · fleet · settings"]
+WSRB["Remote browser viewer<br/>/api/ws/remote-browser/{session_id}"]
 
-  
+SOCKW["SOCKS WSS tunnel<br/>/api/devices/{id}/socks-ws"]
 
-WSD["Dashboard WebSocket
+DISP["Command dispatch<br/>requestId · queue · waiters"]
 
-/api/ws/dashboard"]
+BUS["Event fan-out<br/>dashboard subscriptions"]
 
-  
+ENROLL["Agent enrollment<br/>build token · mTLS material"]
 
-WSA["Agent WebSocket
-
-/api/ws/device"]
-
-  
-
-WSRB["Remote browser viewer
-
-/api/ws/remote-browser/{session_id}"]
-
-  
-
-SOCKW["SOCKS WSS tunnel
-
-/api/devices/{id}/socks-ws"]
-
-  
-
-DISP["Command dispatch
-
-requestId · queue · waiters"]
-
-  
-
-BUS["Event fan-out
-
-dashboard subscriptions"]
-
-  
-
-ENROLL["Agent enrollment
-
-build token · mTLS material"]
-
-  
-
-TASKS["Task runner
-
-Python SDK hooks"]
-
-  
+TASKS["Task runner<br/>Python SDK hooks"]
 
 TL["Timeline recorder"]
 
@@ -309,83 +281,25 @@ end
 
 subgraph DOMAINS["API DOMAINS"]
 
-  
+D1["Auth & access<br/>auth · security · accounts<br/>dashboard-users"]
 
-D1["Auth & access
+D2["Fleet & device core<br/>devices · tags · groups<br/>command queue · capabilities<br/>timeline · now-playing"]
 
-auth · security · accounts
+D3["Screen & HVNC<br/>live desktop · hidden desktop<br/>session control"]
 
-dashboard-users"]
+D4["Media<br/>webcam · microphone"]
 
-  
+D5["Discovery & clipboard<br/>discovery/* inventory<br/>clipboard monitoring"]
 
-D2["Fleet & device core
+D6["Files & search<br/>files · local_search MFT"]
 
-devices · tags · groups
+D7["Network tools<br/>remote_browser · socks_proxy<br/>onsite_relay orchestration"]
 
-command queue · capabilities
+D8["Automation<br/>tasks · assignments · runs"]
 
-timeline · now-playing"]
+D9["Build & artifacts<br/>agent builds · rotate/revoke<br/>agent update packages"]
 
-  
-
-D3["Screen & HVNC
-
-live desktop · hidden desktop
-
-session control"]
-
-  
-
-D4["Media
-
-webcam · microphone"]
-
-  
-
-D5["Discovery & clipboard
-
-discovery/* inventory
-
-clipboard monitoring"]
-
-  
-
-D6["Files & search
-
-files · local_search MFT"]
-
-  
-
-D7["Network tools
-
-remote_browser · socks_proxy
-
-onsite_relay orchestration"]
-
-  
-
-D8["Automation
-
-tasks · assignments · runs
-
-integrate webhooks"]
-
-  
-
-D9["Build & artifacts
-
-agent builds · rotate/revoke
-
-agent update packages"]
-
-  
-
-D10["Platform
-
-settings · telegram-bot
-
-health · fleet policies"]
+D10["Platform<br/>settings · telegram-bot<br/>health · fleet policies"]
 
 end
 
@@ -393,23 +307,11 @@ end
 
 subgraph INFRA["INFRASTRUCTURE"]
 
-  
+PG[("PostgreSQL<br/>SQLAlchemy models")]
 
-PG[("PostgreSQL
+PW["Playwright Chromium<br/>CDP screencast"]
 
-SQLAlchemy models")]
-
-  
-
-PW["Playwright Chromium
-
-CDP screencast"]
-
-  
-
-SECRETS["Runtime secrets
-
-JWT · fleet CA · .env"]
+SECRETS["Runtime secrets<br/>JWT · fleet CA · .env"]
 
 end
 
@@ -417,21 +319,9 @@ end
 
 subgraph BUILD["BUILD PIPELINE"]
 
-  
+GOBUILD["Go agent builder<br/>Docker worker · build tags<br/>EXE · SCR · DLL · CPL · PS1"]
 
-GOBUILD["Go agent builder
-
-Docker worker · build tags
-
-EXE · SCR · DLL · CPL · PS1"]
-
-  
-
-ART["Artifact manager
-
-build history · download
-
-enrollment lifecycle"]
+ART["Artifact manager<br/>build history · download<br/>enrollment lifecycle"]
 
 end
 
@@ -439,45 +329,15 @@ end
 
 subgraph FLEET["WINDOWS FLEET · GO AGENT"]
 
-  
+AG["Windows agent<br/>Gorilla WebSocket<br/>modular blackwire_* tags"]
 
-AG["Windows agent
+SHELL["Shell & commands<br/>ConPTY PowerShell<br/>Win7 pipe fallback"]
 
-Gorilla WebSocket
+CONTROL["Desktop control<br/>screen stream · HVNC<br/>input injection"]
 
-modular blackwire_* tags"]
+RELAY["onsite_relay TCP<br/>target LAN egress"]
 
-  
-
-SHELL["Shell & commands
-
-ConPTY PowerShell
-
-Win7 pipe fallback"]
-
-  
-
-CONTROL["Desktop control
-
-screen stream · HVNC
-
-input injection"]
-
-  
-
-RELAY["onsite_relay TCP
-
-target LAN egress"]
-
-  
-
-MODULES["Optional modules
-
-discovery · files
-
-webcam · audio
-
-clipboard · local_search"]
+MODULES["Optional modules<br/>discovery · files<br/>webcam · audio<br/>clipboard · local_search"]
 
 end
 
@@ -543,11 +403,7 @@ HTTP --> SECRETS
 
   
 
-WSA <-->|"Persistent WSS
-
-heartbeat · commands
-
-events · results"| AG
+WSA <-->|"Persistent WSS · heartbeat · commands · events · results"| AG
 
   
 
@@ -603,29 +459,11 @@ class GOBUILD,ART build
 
   
 
-## 📸 Preview
-
-  
-
-<div  align="center">
-
-<img  src="images/devices.png"  alt="Device list">
-
-<img  src="images/device-detail.png"  alt="Device workspace">
-
-</div>
-
-  
-
-> Add PNG captures under [`images/`](images/) before publishing (see [`images/README.md`](images/README.md)).
-
-  
-
 ## ▶️ Demo video
 
   
 
-- [Watch demo on YouTube](https://www.youtube.com/watch?v=nHeBlX6TOXM)
+- [Watch demo on YouTube](https://www.youtube.com/watch?v=m0VARcAat7I)
 
 - Local marketing page: run `python scripts/generate_landing.py`, then open `/landing/` on your frontend URL.
 
@@ -651,135 +489,11 @@ class GOBUILD,ART build
 
   
 
-Configure the agent and build a customized binary for deployment — directly from the dashboard, no local Go toolchain required for operators.
+Operators compile customized agents from the dashboard (**Build** in the sidebar): output formats (`.exe`, `.scr`, `.dll`, `.cpl`), modules, stealth options, and enrollment lifecycle. No local Go toolchain is required on operator workstations.
 
   
 
-Open **Build** in the sidebar after signing in.
-
-  
-
-### Connection & identity
-
-  
-
-| Option | Description |
-
-|:--|:--|
-
-| **Fleet WebSocket URL** | Control-plane address the agent dials (e.g. `wss://your-host/api/ws/device`). Set **Settings → General → Default fleet WebSocket URL** for new builds |
-
-| **Output file name** | Base name for artifacts (`.exe`, `.scr`, `.dll`, `.cpl`, `.ps1`) |
-
-| **Display / description** | Optional metadata for build history |
-
-| **Modules** | Compile-time feature set (shell is always included) |
-
-  
-
-### Output formats
-
-  
-
-| Format | Description |
-
-|:--|:--|
-
-| **`.exe`** | Standard portable agent |
-
-| **`.scr`** | Screensaver entry points (`/s`, `/c`, `/p`) |
-
-| **`.ps1`** | Launcher script; decodes agent to ephemeral `%TEMP%` at run time |
-
-| **`.dll`** | `rundll32` export, **attach** to a host process, **proxy** forwarder ZIP, or Control Panel **`.cpl`** |
-
-  
-
-### Compile-time modules
-
-  
-
-| Module | Purpose |
-
-|:--|:--|
-
-| **shell**  *(required)* | Remote PowerShell and one-shot commands |
-
-| **discovery** | Host inventory (programs, network, security, credentials, …) |
-
-| **files** | Remote file manager |
-
-| **screen** | Live desktop stream |
-
-| **hvnc** | Hidden virtual desktop *(disabled in Windows 7 compat builds)* |
-
-| **webcam** / **audio** | Camera and microphone |
-
-| **remote_browser** / **socks_proxy** | Shared TCP relay for on-target network egress |
-
-| **local_search** | NTFS MFT name/path search (elevated agent) |
-
-| **clipboard_monitoring** | Clipboard access and optional change logging |
-
-  
-
-### Stealth & hardening
-
-  
-
-| Option | Description |
-
-|:--|:--|
-
-| **Hide console** | Run without a visible console window |
-
-| **Anti-VM / anti-sandbox** | Optional environmental exits at startup |
-
-| **Anti-tamper** | Debugger / analysis tooling checks |
-
-| **Require certificate pinning** | Refuse connect without fleet trust material |
-
-| **Windows 7 compatibility** | Go 1.20.14 toolchain, pipe-based shell, HVNC stripped |
-
-  
-
-### Security & lifecycle
-
-  
-
-| Option | Description |
-
-|:--|:--|
-
-| **mTLS enrollment** | Per-build client certificates registered on first connect |
-
-| **Rotate enrollment token** | Invalidates leaked installers without rotating fleet CA |
-
-| **Revoke enrollment** | Disconnects and blocks hosts tied to a build row |
-
-| **Authenticode** | Sign production binaries on the build host when configured |
-
-  
-
-### Build & download
-
-  
-
-1. Click **Build** — the server queues a Go compile in the background
-
-2. Wait for status: **queued → building → ready**
-
-3. Download EXE, SCR, DLL, CPL, or PS1 from build history
-
-4. Track config fingerprint, quotas, and enrollment state per row
-
-  
-
-Once the agent runs on an authorized host, it connects over WebSocket and shows as **Online** in the dashboard.
-
-  
-
-Full reference: sign in and open **Documentation → Build** (`/docs/build`).
+Full reference: sign in to the dashboard and open **Documentation → Build Center** (`/docs/build`).
 
   
 
@@ -807,7 +521,11 @@ Contact us on Telegram:
 
   
 
-[![Telegram](https://img.shields.io/badge/Telegram-@amajax-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/amajax)
+<p  align="center">
+
+<a  href="https://t.me/amajax"><img  src="https://img.shields.io/badge/Telegram-@amajax-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white"  alt="Telegram"  /></a>
+
+</p>
 
   
 
