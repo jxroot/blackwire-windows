@@ -20,14 +20,14 @@
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Silent Windows endpoint management — real-time dashboard, remote control &amp; modular Go agent over WebSocket. Build Center (EXE, SCR, DLL, CPL, PS1), discovery, automation, and operator RBAC." />
+  <meta name="description" content="Silent Windows endpoint management — React 19 fleet dashboard, multi-tab remote PowerShell, HVNC, files, discovery, Build Center (EXE, SCR, DLL, CPL, PS1), onsite relay browser &amp; SOCKS, automation, and operator RBAC." />
   <title>BlackWire Windows — Silent link. Full control.</title>
   <meta property="og:type" content="website" />
   <meta property="og:title" content="BlackWire Windows — Silent link. Full control." />
-  <meta property="og:description" content="Silent Windows endpoint management — real-time dashboard, remote control &amp; modular Go agent over WebSocket." />
+  <meta property="og:description" content="Windows fleet dashboard — multi-tab remote shell, HVNC, files, discovery, Build Center agents, and onsite relay browser/SOCKS over a modular Go agent." />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="BlackWire Windows — Silent link. Full control." />
-  <meta name="twitter:description" content="Silent Windows endpoint management — real-time dashboard, remote control &amp; modular Go agent over WebSocket." />
+  <meta name="twitter:description" content="Windows fleet dashboard — multi-tab remote shell, HVNC, files, discovery, Build Center agents, and onsite relay browser/SOCKS over a modular Go agent." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="icon" type="image/png" id="bw-favicon" href="data:," />
@@ -3463,7 +3463,7 @@ body.nav-open {
           </div>
         </div>
         <div class="floating-chip chip-1">
-          <span>⌨️</span> ConPTY shell
+          <span>⌨️</span> Multi-tab shell
         </div>
         <div class="floating-chip chip-2">
           <span>🖥️</span> HVNC desktop
@@ -3474,7 +3474,7 @@ body.nav-open {
       </div>
     </section>
 
-  <!-- Demo Video (same embed as APK landing — replace video id / copy when ready) -->
+  <!-- Platform demo (YouTube embed — update video id when a new walkthrough ships) -->
     <section class="section section-alt" id="demos">
       <div class="container">
         <div class="section-head reveal">
@@ -3482,18 +3482,18 @@ body.nav-open {
           <h2>See BlackWire<br /><span class="gradient-text">in action</span></h2>
           <p>Platform walkthrough — Windows fleet dashboard, modular agent Build Center, device workspace, and automation.</p>
           <ul class="demo-bullets reveal">
-            <li>Device workspace — shell, screen/HVNC, files, 14-tab Discovery inventory, remote browser &amp; SOCKS</li>
-            <li>Build Center — EXE, SCR, DLL attach/proxy, CPL, PS1, optional modules &amp; Windows 7 compat</li>
-            <li>Tasks, command queue, tags &amp; groups, timeline, and integration API</li>
+            <li>Device workspace — up to 4 persisted PowerShell tabs (ConPTY), screen/HVNC, file manager, 14-tab Discovery, remote browser &amp; SOCKS</li>
+            <li>Build Center page — EXE, SCR, DLL attach/proxy, CPL, PS1, build history, optional modules &amp; Windows 7 compat</li>
+            <li>Fleet layout — world map, tags &amp; groups, timeline, tasks, command queue, and <code>integrate/v1</code> API</li>
           </ul>
         </div>
 
         <div class="demo-showcase reveal">
-          <div class="video-frame video-frame-lg" data-youtube-id="nHeBlX6TOXM">
+          <div class="video-frame video-frame-lg" data-youtube-id="m0VARcAat7I">
             <div class="video-placeholder youtube-poster">
               <img
                 class="youtube-thumb"
-                src="https://i.ytimg.com/vi/nHeBlX6TOXM/hqdefault.jpg"
+                src="https://i.ytimg.com/vi/m0VARcAat7I/hqdefault.jpg"
                 alt="BlackWire Windows platform demo"
                 loading="lazy"
               />
@@ -3503,7 +3503,7 @@ body.nav-open {
             </div>
           </div>
           <p class="demo-video-link">
-            <a href="https://www.youtube.com/watch?v=nHeBlX6TOXM" target="_blank" rel="noopener">Watch on YouTube</a>
+            <a href="https://www.youtube.com/watch?v=m0VARcAat7I" target="_blank" rel="noopener">Watch on YouTube</a>
           </p>
         </div>
       </div>
@@ -3512,60 +3512,139 @@ body.nav-open {
     <section class="section" id="features">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-tag">Dashboard</span>
-          <h2>Fleet visibility<br /><span class="gradient-text">for Windows hosts</span></h2>
-          <p>Live presence, searchable inventory, operator permissions, and in-app documentation — no Android Studio, no handset quirks.</p>
+          <span class="section-tag">Dashboard &amp; Management</span>
+          <h2>Smart management<br /><span class="gradient-text">all endpoints at a glance</span></h2>
+          <p>Live status, search, tags, and operator controls — fleet-wide updates over WebSocket without refreshing the page.</p>
         </div>
+
+        <h3 class="reveal" style="margin:0 0 1.25rem;font-size:1.15rem;font-weight:600;color:var(--text-muted);">Fleet dashboard</h3>
         <div class="feature-grid">
           <article class="feature-card reveal">
-            <div class="feature-icon">●</div>
-            <h3>Online / offline presence</h3>
-            <p>Agent WebSocket sessions drive live status; metadata stays when a host disconnects.</p>
+            <div class="feature-icon">📊</div>
+            <h3>Online / Offline</h3>
+            <p>Live connection status for every Windows host via <code>/api/ws/dashboard</code> presence.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">🔍</div>
+            <h3>Advanced Search &amp; Filters</h3>
+            <p>Find hosts by hostname, tags, groups, and online state across large fleets.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">⚡</div>
+            <h3>Real-time Updates</h3>
+            <p>No page refresh — device rows, counts, and workspace tiles update as agents connect.</p>
           </article>
           <article class="feature-card reveal">
             <div class="feature-icon">🪟</div>
-            <h3>Active window title</h3>
-            <p>Foreground window reporting on the device list and detail header — correlate activity without starting screen capture.</p>
+            <h3>Active Window Title</h3>
+            <p>Foreground window on the device list and detail header — lightweight activity signal without screen capture.</p>
           </article>
           <article class="feature-card reveal">
+            <div class="feature-icon">🗺️</div>
+            <h3>World Map</h3>
+            <p>Plot fleet geography when agents report coordinates or derived geo metadata.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">📈</div>
+            <h3>Host Telemetry</h3>
+            <p>OS build, user context, and agent-reported metrics surfaced on the dashboard and device cards.</p>
+          </article>
+        </div>
+
+        <h3 class="reveal" style="margin:2.75rem 0 1.25rem;font-size:1.15rem;font-weight:600;color:var(--text-muted);">Organization &amp; operators</h3>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
             <div class="feature-icon">🏷️</div>
-            <h3>Tags &amp; groups</h3>
-            <p>Owner-scoped labels and groups with dashboard filters and per-device editors — same organizational model as the Android edition.</p>
+            <h3>Tags &amp; Groups</h3>
+            <p>Owner-scoped labels and groups — filter the fleet instantly from the dashboard.</p>
           </article>
           <article class="feature-card reveal">
             <div class="feature-icon">🔐</div>
-            <h3>Dashboard users &amp; features</h3>
-            <p>Granular feature flags per operator — workspace tiles gray out when the agent or your role lacks a module.</p>
+            <h3>Dashboard Users &amp; Features</h3>
+            <p>Per-operator RBAC — workspace tiles gray out when the agent or your role lacks a module.</p>
           </article>
           <article class="feature-card reveal">
-            <div class="feature-icon">🔨</div>
-            <h3>Build Center</h3>
-            <p>Server-side Go toolchain builds agents with selectable modules, stealth options, and download history.</p>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon">📜</div>
-            <h3>Activity timeline</h3>
-            <p>Command history with timestamps and output on each device; module toggles control what gets recorded.</p>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon">📋</div>
-            <h3>Command queue</h3>
-            <p>Queue scripts for connect-time or auto-run while online — serialized execution on the agent.</p>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon">📖</div>
-            <h3>In-dashboard docs</h3>
-            <p>Guides for build, DLL proxy, Docker, remote browser, and agent protocol at <code>/docs</code> after sign-in.</p>
+            <div class="feature-icon">📊</div>
+            <h3>Quotas &amp; Audit</h3>
+            <p>Build and device quotas per user; super-admin audit log for privileged actions.</p>
           </article>
           <article class="feature-card reveal">
             <div class="feature-icon">🔑</div>
-            <h3>Integration API keys</h3>
-            <p>Scoped automation keys for <code>/api/integrate/v1/*</code> with sensitive-action safeguards.</p>
+            <h3>Integration API Keys</h3>
+            <p>Scoped keys for <code>/api/integrate/v1/*</code> with sensitive-action safeguards.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">📖</div>
+            <h3>In-dashboard Docs</h3>
+            <p>Build, DLL proxy, Docker, remote browser, and protocol guides at <code>/docs</code> after sign-in.</p>
           </article>
           <article class="feature-card reveal">
             <div class="feature-icon">⬆️</div>
-            <h3>Elevation awareness</h3>
-            <p>Workspace shows admin vs. limited agent rights — required for modules like Local Search (NTFS MFT indexing).</p>
+            <h3>Elevation Awareness</h3>
+            <p>Workspace surfaces admin vs. limited agent rights — required for Local Search and other privileged modules.</p>
+          </article>
+        </div>
+
+        <h3 class="reveal" style="margin:2.75rem 0 1.25rem;font-size:1.15rem;font-weight:600;color:var(--text-muted);">Automation &amp; queue</h3>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">📜</div>
+            <h3>Activity Timeline</h3>
+            <p>Unified log of shell, discovery, tasks, command queue runs, and module events per device.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">⚙️</div>
+            <h3>Tasks &amp; Assignments</h3>
+            <p>Sandboxed Python on the server — triggers on register, first connection, or online; per-device overrides.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">📋</div>
+            <h3>Command Queue</h3>
+            <p>Queue one-time commands that run in order — auto-run while online or drain on reconnect.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">🧩</div>
+            <h3>Toggleable Modules</h3>
+            <p>Per-device recording toggles and compile-time agent modules — enable only what each engagement needs.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">🐍</div>
+            <h3>Fleet Automation</h3>
+            <p>Bulk PowerShell jobs across online hosts from the sidebar <strong>Automation</strong> page with live job status.</p>
+          </article>
+        </div>
+
+        <h3 class="reveal" style="margin:2.75rem 0 1.25rem;font-size:1.15rem;font-weight:600;color:var(--text-muted);">Build &amp; delivery</h3>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">🔨</div>
+            <h3>Build Center</h3>
+            <p>Dedicated <strong>Build</strong> page with server-side Go toolchain — modular agents, stealth options, quotas, and artifact history (no modal workflow).</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">📦</div>
+            <h3>EXE · SCR · DLL · CPL · PS1</h3>
+            <p>Portable EXE, screensaver SCR, DLL attach/proxy/CPL, and PS1 launcher — no local Go install for operators.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">🔌</div>
+            <h3>DLL Attach &amp; Proxy</h3>
+            <p><code>LoadLibrary</code> attach with detached host, export proxy ZIP forwarders, or Control Panel <code>.cpl</code> applets.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">🎫</div>
+            <h3>Enrollment Lifecycle</h3>
+            <p>Per-build mTLS material — rotate enrollment tokens or revoke a leaked build without rotating fleet CA.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">7️⃣</div>
+            <h3>Windows 7 Compat</h3>
+            <p>Optional Go 1.20 builds with pipe-based shell; HVNC and incompatible modules stripped automatically.</p>
+          </article>
+          <article class="feature-card reveal">
+            <div class="feature-icon">📋</div>
+            <h3>Build History</h3>
+            <p>Queued → building → ready states, config fingerprint, and artifact download per row.</p>
           </article>
         </div>
       </div>
@@ -3607,7 +3686,7 @@ body.nav-open {
             </div>
             <div class="remote-info">
               <h3>Remote PowerShell</h3>
-              <p>ConPTY-backed interactive shell (pipe fallback on Windows 7 compat builds). Default module in every agent.</p>
+              <p>Up to four ConPTY tabs per device with persisted sessions and reattach after refresh (pipe fallback on Windows 7 compat builds). Default module in every agent.</p>
             </div>
           </div>
           <div class="remote-card reveal" data-accent="violet">
@@ -3622,7 +3701,7 @@ body.nav-open {
             </div>
             <div class="remote-info">
               <h3>HVNC</h3>
-              <p>Hidden virtual desktop and stealth browsing — disabled automatically on Windows 7 compatibility builds.</p>
+              <p>Hidden virtual desktop and stealth browsing — launch apps from quoted paths (e.g. Program Files); stripped automatically on Windows 7 compatibility builds.</p>
             </div>
           </div>
           <div class="remote-card reveal" data-accent="amber">
@@ -3635,7 +3714,7 @@ body.nav-open {
             </div>
             <div class="remote-info">
               <h3>File manager</h3>
-              <p>Browse, upload, and download across volumes on the target host.</p>
+              <p>Browse drives, upload with overwrite confirmation, and stream large downloads reliably across volumes on the target host.</p>
             </div>
           </div>
           <div class="remote-card reveal" data-accent="emerald">
@@ -3652,7 +3731,7 @@ body.nav-open {
             </div>
             <div class="remote-info">
               <h3>Webcam &amp; microphone</h3>
-              <p>Optional capture modules — enable at compile time for smaller default binaries.</p>
+              <p>Optional capture modules with selectable input devices in the dashboard — enable at compile time for smaller default binaries.</p>
             </div>
           </div>
           <div class="remote-card reveal" data-accent="violet">
@@ -3766,7 +3845,7 @@ body.nav-open {
           <span class="section-tag">Through the target</span>
           <h2>On-site relay<br /><span class="gradient-text">browser &amp; SOCKS</span></h2>
           <p>
-            Browse intranet sites and route TCP through the enrolled Windows host — without opening inbound ports on your server.
+            Open <code>http</code>/<code>https</code> URLs and route TCP through the enrolled Windows host — pages load with the device&apos;s network egress, without inbound ports on your server.
             Both modules share one <code>onsite_relay</code> tunnel on the agent WebSocket.
           </p>
         </div>
@@ -3800,7 +3879,7 @@ body.nav-open {
             <span class="stack-node-dot"></span>
             <div class="stack-node-copy">
               <span class="stack-node-label">Egress</span>
-              <span class="stack-node-title">Target LAN</span>
+              <span class="stack-node-title">Host egress</span>
             </div>
           </div>
         </div>
@@ -3819,7 +3898,7 @@ body.nav-open {
             <div class="remote-info">
               <h3>🌍 Remote Browser</h3>
               <p>
-                Headless <strong>Playwright Chromium</strong> on the backend — pages load as if from the Windows endpoint.
+                Headless <strong>Playwright Chromium</strong> on the backend — any allowed <code>http</code>/<code>https</code> URL is fetched through the endpoint&apos;s network (intranet, RFC1918, or public).
                 CDP screencast streams to the dashboard; outbound TCP uses <code>server:onsite_relay</code> on the agent.
                 Build tag <code>blackwire_remote_browser</code>.
               </p>
@@ -3913,29 +3992,88 @@ body.nav-open {
       </div>
     </section>
 
-    <section class="section" id="automation">
+    <section class="section section-alt" id="automation">
       <div class="container">
         <div class="section-head reveal">
-          <span class="section-tag">Automation</span>
-          <h2>Tasks &amp; hooks<br /><span class="gradient-text">beyond one-off clicks</span></h2>
-          <p>Fleet scripts, queued commands, and HTTP integration for CI or SOAR-style workflows.</p>
+          <span class="section-tag">Automation &amp; Scripting</span>
+          <h2>Python-powered<br /><span class="gradient-text">tasks &amp; command queue</span></h2>
+          <p>Write sandboxed async Python on the server with a built-in device SDK — trigger on register or online, assign per host, and queue one-off actions from the device workspace.</p>
         </div>
-        <div class="feature-grid">
-          <article class="feature-card reveal">
-            <div class="feature-icon">⚙️</div>
-            <h3>Fleet tasks</h3>
-            <p>Assign automation scripts to devices; test runs from the device workspace Tasks tab.</p>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon">📋</div>
-            <h3>Command queue</h3>
-            <p>Persist commands for reconnect or drain while online — pairs with timeline and module recording settings.</p>
-          </article>
-          <article class="feature-card reveal">
-            <div class="feature-icon">📎</div>
-            <h3>Clipboard monitoring</h3>
-            <p>Toggle monitoring, read/write clipboard, rules, and saved logs from the dedicated workspace module.</p>
-          </article>
+        <div class="automation-layout">
+          <div class="automation-visual reveal">
+            <div class="code-panel">
+              <div class="code-header">
+                <span>task_script.py</span>
+                <span class="code-badge">Sandboxed SDK</span>
+              </div>
+              <pre class="code-body"><code><span class="code-comment"># Runs on device online</span>
+<span class="code-keyword">async def</span> <span class="code-fn">main</span>():
+    info = <span class="code-keyword">await</span> device.info()
+    log.info(info[<span class="code-str">"hostname"</span>])
+
+    out = <span class="code-keyword">await</span> device.run_shell(
+        <span class="code-str">"Get-NetTCPConnection -State Listen | Select-Object -First 5"</span>
+    )
+    log.info(out[<span class="code-str">"stdout"</span>])
+
+    <span class="code-keyword">await</span> alerts.telegram(
+        <span class="code-str">f"Online: {info.get('hostname')}"</span>
+    )</code></pre>
+            </div>
+            <div class="hook-events">
+              <span class="hook-chip">first_connection</span>
+              <span class="hook-chip">on_register</span>
+              <span class="hook-chip">on_online</span>
+              <span class="hook-chip">task_run</span>
+              <span class="hook-chip">command_queue</span>
+              <span class="hook-chip">shell</span>
+              <span class="hook-chip">discovery</span>
+              <span class="hook-chip">timeline</span>
+            </div>
+          </div>
+          <div class="automation-content reveal">
+            <div class="auto-block">
+              <h3>⚙️ Tasks &amp; Task Assignments</h3>
+              <p>Automated Python scripts executed on the server with Windows device SDK access.</p>
+              <ul class="auto-list">
+                <li>Triggers: <strong>first connection</strong>, <strong>on register</strong>, and <strong>on online</strong></li>
+                <li>Global and per-device task definitions with assignment policies, overrides, and reset</li>
+                <li>Fleet <strong>Automation</strong> page for bulk PowerShell across online hosts</li>
+                <li>Test runs from the device workspace <strong>Tasks</strong> tab; execution history and timeline logging</li>
+                <li>Sandboxed — no imports, no filesystem or raw network access from task scripts</li>
+              </ul>
+            </div>
+            <div class="auto-block">
+              <h3>🔌 Integration API</h3>
+              <p>Drive the same fleet actions from CI, SOAR, or custom tooling without opening the dashboard.</p>
+              <ul class="auto-list">
+                <li><code>/api/integrate/v1/*</code> with scoped <code>X-Fleet-Api-Key</code> headers</li>
+                <li>Device-scoped turns and sensitive-action safeguards</li>
+                <li>Complements interactive shell, HVNC, and discovery workflows</li>
+                <li>Pair with dashboard users, quotas, and feature-group permissions</li>
+              </ul>
+            </div>
+            <div class="auto-block">
+              <h3>📊 Runs &amp; timeline</h3>
+              <p>Every automation path leaves an audit trail on the device and in server logs.</p>
+              <ul class="auto-list">
+                <li><code>/api/tasks</code> CRUD, assignments, and manual test runs</li>
+                <li><code>/api/task-runs</code> — per-device execution records</li>
+                <li>Device <strong>Timeline</strong> tab correlates shell, tasks, and queue activity</li>
+                <li>Optional timeline webhook for external SIEM ingestion</li>
+              </ul>
+            </div>
+            <div class="auto-block">
+              <h3>📋 Command Queue</h3>
+              <p>Queue one-time device actions — PowerShell, sandboxed task scripts, screenshots, audio snippets, clipboard, and system info.</p>
+              <ul class="auto-list">
+                <li>Action types: <code>run_shell</code>, <code>script</code>, <code>screen_snapshot</code>, <code>record_audio</code>, <code>clipboard_set</code>, <code>open_url</code>, <code>get_system_info</code></li>
+                <li><strong>Auto-run</strong> while online or <strong>on connect</strong> — drain when the agent reconnects</li>
+                <li>Reorder, delete, and <strong>Run queue now</strong> from the dashboard</li>
+                <li>Execution history with success/error status per item — works alongside Tasks</li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -4044,7 +4182,7 @@ ws://host:3000/api/ws/device</code></pre>
             <h4><span class="matrix-group-icon">🖥️</span> Device workspace</h4>
             <ul>
               <li><span class="matrix-icon">🖥️</span> Session — unified stream &amp; control</li>
-              <li><span class="matrix-icon">💻</span> Remote Shell — PowerShell / ConPTY</li>
+              <li><span class="matrix-icon">💻</span> Remote Shell — multi-tab PowerShell / ConPTY (persist &amp; reattach)</li>
               <li><span class="matrix-icon">📁</span> File manager — upload &amp; download</li>
               <li><span class="matrix-icon">🖥️</span> Live screen — desktop capture</li>
               <li><span class="matrix-icon">📺</span> HVNC — hidden virtual desktop</li>
@@ -4062,11 +4200,12 @@ ws://host:3000/api/ws/device</code></pre>
           <div class="matrix-group">
             <h4><span class="matrix-group-icon">⚙️</span> Automation</h4>
             <ul>
-              <li><span class="matrix-icon">⚙️</span> Fleet tasks &amp; device test runs</li>
-              <li><span class="matrix-icon">📋</span> Command queue — connect &amp; auto-run</li>
-              <li><span class="matrix-icon">📜</span> Timeline with command output</li>
+              <li><span class="matrix-icon">⚙️</span> Tasks &amp; task assignments (global / per device)</li>
+              <li><span class="matrix-icon">🐍</span> Sandboxed Python SDK — <code>device.run_shell</code>, <code>device.info</code></li>
+              <li><span class="matrix-icon">📋</span> Command queue — shell, script, snapshot, audio, clipboard</li>
+              <li><span class="matrix-icon">▶️</span> Auto-run or drain on reconnect</li>
+              <li><span class="matrix-icon">📜</span> Task runs, queue history &amp; timeline</li>
               <li><span class="matrix-icon">🔑</span> Integration API (<code>integrate/v1</code>)</li>
-              <li><span class="matrix-icon">🌐</span> Protocol codegen (Go / Python / TS)</li>
             </ul>
           </div>
           <div class="matrix-group">
@@ -4236,9 +4375,9 @@ ws://host:3000/api/ws/device</code></pre>
           <article class="stack-panel" data-accent="violet">
             <p class="stack-panel-kicker">Operator UI</p>
             <h3>React dashboard</h3>
-            <p class="stack-panel-desc">Device workspace, Build Center, automation pages, settings, and embedded documentation.</p>
+            <p class="stack-panel-desc">Fleet sidebar layout, multi-tab device workspace, Build Center page, automation, settings, and embedded docs.</p>
             <div class="stack-chips">
-              <span class="stack-chip">React</span>
+              <span class="stack-chip">React 19</span>
               <span class="stack-chip">TypeScript</span>
               <span class="stack-chip">Vite</span>
               <span class="stack-chip">Tailwind</span>
